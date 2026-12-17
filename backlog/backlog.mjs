@@ -213,7 +213,7 @@ export const backlog = [
   { key: 'T27', type: 'task', parent: 'E7', title: 'Làm rõ với khách: số tiền đủ điều kiện (trước / sau thuế) và bậc tỷ lệ', labels: ['question', '完納奨励金'], role: 'PL', sprint: 'Sprint 1',
     goal: 'Hai biến quyết định công thức đang là giả định (A03, SAKURA_DESIGN Q2).',
     spec: ['SAKURA_DESIGN §11 Q2', 'CALCULATE_INCENTIVE_TECH §5'],
-    scope: ['Câu hỏi kèm ví dụ số cho 2 cách hiểu', 'Hỏi thêm: có bậc tỷ lệ theo tỷ lệ trả đúng hạn không', 'Cập nhật spec + issue T30, T31'],
+    scope: ['Câu hỏi kèm ví dụ số cho 2 cách hiểu', 'Hỏi thêm: có bậc tỷ lệ theo tỷ lệ trả đúng hạn không', 'Cập nhật spec + issue #39, #40'],
     ac: ['Có câu trả lời, test vector cập nhật theo'] },
   { key: 'T28', type: 'task', parent: 'E7', title: 'Nhập CSV thu tiền từ kế toán (EV2)', labels: ['完納奨励金'], role: 'BE-2', sprint: 'Sprint 3',
     goal: 'Thay dữ liệu seed bằng dữ liệu thu tiền thật từ kế toán (A04).',

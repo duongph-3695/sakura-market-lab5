@@ -1,0 +1,57 @@
+[
+ {
+  "day": "Bắt đầu",
+  "ideal": 46,
+  "actual": 46
+ },
+ {
+  "day": "01-04",
+  "ideal": 41.4,
+  "actual": 46
+ },
+ {
+  "day": "01-05",
+  "ideal": 36.8,
+  "actual": 45
+ },
+ {
+  "day": "01-06",
+  "ideal": 32.2,
+  "actual": 45
+ },
+ {
+  "day": "01-07",
+  "ideal": 27.6,
+  "actual": 41
+ },
+ {
+  "day": "01-08",
+  "ideal": 23,
+  "actual": 41
+ },
+ {
+  "day": "01-11",
+  "ideal": 18.4,
+  "actual": 35
+ },
+ {
+  "day": "01-12",
+  "ideal": 13.8,
+  "actual": 30
+ },
+ {
+  "day": "01-13",
+  "ideal": 9.2,
+  "actual": 26
+ },
+ {
+  "day": "01-14",
+  "ideal": 4.6,
+  "actual": 21
+ },
+ {
+  "day": "01-15",
+  "ideal": 0,
+  "actual": 15
+ }
+]
