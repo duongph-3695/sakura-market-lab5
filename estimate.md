@@ -63,6 +63,8 @@ Người duyệt (PL) đi lần lượt từng issue, 2 bước: chọn mức (r
 4. Ghi lên Project bằng skill [`skills/swp-to-project`](skills/swp-to-project/SKILL.md), cùng 1 hệ số cho cả 59 item. Đọc lại sau khi ghi: 0 lệch.
 5. Đổi hệ số (vd sau 2 sprint có velocity thực) thì chạy lại skill với `--hours-per-swp` mới cho **toàn bộ** item, không sửa lẻ.
 
+> **Lưu ý khi xem HTML:** nút "Giờ" trong báo cáo của skill mặc định **1 giờ / SWP**, vì Project chưa có dữ liệu giờ lịch sử. Hệ số này người xem tự chỉnh được, và skill ghi rõ chỉ để tham khảo. Nhập **3** vào ô hệ số thì số giờ trên HTML khớp với trường "Giờ ước lượng" trên Project và bảng dưới đây.
+
 ## 3. Tổng theo epic
 
 | Epic | Số issue | Tổng SWP | Tổng giờ | Ghi chú |
